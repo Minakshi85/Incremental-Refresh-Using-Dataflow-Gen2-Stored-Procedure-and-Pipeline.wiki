@@ -29,6 +29,7 @@ In this project a folder OrderData is created into files section to add CSV file
 <img width="1462" height="748" alt="image" src="https://github.com/user-attachments/assets/851b4adf-e684-4cf7-9061-9238bf88b5f8" />
 
 8. With this data is saved automatically to lakehouse tables section
+<img width="1799" height="292" alt="image" src="https://github.com/user-attachments/assets/07cf44eb-ac6f-4410-b6ef-7f931673b7f4" />
 
 
 

@@ -35,5 +35,3 @@ In this project a folder OrderData is created into files section to add CSV file
 
 
 
-
-using  activities such Dataflow Gen2 , Stored Procedure and orchestration using Pipelines. 

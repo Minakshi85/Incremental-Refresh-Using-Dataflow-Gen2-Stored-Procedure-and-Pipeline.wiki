@@ -6,11 +6,22 @@ In this project a folder OrderData is created into files section to add CSV file
 
 ### **2. Data Processing using Dataflow Gen2 and loading to lakehouse tables section**
 1. In lakehouse select get data and choose Dataflow Gen2.
-  <img width="381" height="410" alt="image" src="https://github.com/user-attachments/assets/40c4c4f2-7e99-4591-897f-3af5b0c6f5df" />
+  <img width="381" height="410" alt="image" src="https://github.com/user-attachments/assets/40c4c4f2-7e99-4591-897f-3af5b0c6f5df" />                               
 2. Choose Data Source as lakehouse from onelake catalog option
   <img width="1640" height="815" alt="image" src="https://github.com/user-attachments/assets/e531ffd0-506a-46bf-9793-8acf45b6df40" />
 3. Instead of using individual files select the folder OrderData 
  <img width="1642" height="319" alt="image" src="https://github.com/user-attachments/assets/b996882c-a73c-4486-a9eb-4670ba6b512b" />
+
+
+<img width="1513" height="385" alt="image" src="https://github.com/user-attachments/assets/17d6ca56-763d-4c8f-90cc-ef05d5d2dc0e" />
+
+<img width="1070" height="688" alt="image" src="https://github.com/user-attachments/assets/1c81d2f8-e29e-4cac-b504-fedb4c4ae54a" />
+
+<img width="431" height="261" alt="image" src="https://github.com/user-attachments/assets/c52431e9-71f9-4a92-a149-7141aea23872" />
+
+
+
+
 
 
 

@@ -23,8 +23,12 @@ In this project a folder OrderData is created into files section to add CSV file
 6. Delete content column
 <img width="431" height="261" alt="image" src="https://github.com/user-attachments/assets/c52431e9-71f9-4a92-a149-7141aea23872" />
 
+7. Combine files now and click on okay. In the dialogue box you can also select remove files with errors.
+<img width="987" height="292" alt="image" src="https://github.com/user-attachments/assets/c91ddf22-5a81-4bdb-bf43-265bb81bb9e4" />
 
+<img width="1462" height="748" alt="image" src="https://github.com/user-attachments/assets/851b4adf-e684-4cf7-9061-9238bf88b5f8" />
 
+8. With this data is saved automatically to lakehouse tables section
 
 
 
